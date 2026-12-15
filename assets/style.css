@@ -228,8 +228,6 @@ kbd {
   width: 38px; height: 38px; border-radius: 10px;
   font: 700 .85rem var(--sans); border: 1px solid var(--line); background: var(--panel-2);
 }
-.logo-amazon { background: #ff9900; color: #111; border-color: #ff9900; font-size: 1.15rem; }
-.logo-jpmc { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
 .logo-iu { background: #990000; color: #fff; border-color: #990000; }
 .logo-green { background: color-mix(in srgb, var(--green) 18%, var(--panel-2)); }
 .logo-pink { background: color-mix(in srgb, var(--pink) 18%, var(--panel-2)); }
@@ -435,3 +433,7 @@ kbd {
 .logo-pv { background: #0f171e; border-color: #0f171e; color: #fff; }
 .logo-pv { width: 62px; }
 .logo-pv .pv-mark { width: 50px; height: auto; }
+.logo-jpm { width: 62px; background: #f6f1ea; border-color: #e6ddd0; color: #54301a; }
+.logo-jpm .jpm-mark { width: 52px; height: auto; }
+.logo-amz { width: 62px; background: #fff; border-color: #e5e5e5; }
+.logo-amz .amz-mark { width: 50px; height: auto; margin-top: 3px; }
