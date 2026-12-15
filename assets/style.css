@@ -431,5 +431,7 @@ kbd {
   .js .reveal { opacity: 1; transform: none; }
 }
 
-.now-badge.upcoming { color: var(--amber); }
-.now-badge.upcoming .pulse { background: var(--amber); }
+
+.logo-pv { background: #0f171e; border-color: #0f171e; color: #fff; }
+.logo-pv { width: 62px; }
+.logo-pv .pv-mark { width: 50px; height: auto; }
