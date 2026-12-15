@@ -1,171 +1,472 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-
-  <title>Shalmal Portfolio</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom styles for this template -->
-  <link href="css/business-frontpage.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shalmal Sheth · Software Engineer</title>
+  <meta name="description" content="Shalmal Sheth: software engineer in Seattle with 10+ years of experience, 6 at Amazon on Prime Video (Watch Parties, personalized messaging at billions of messages a month). Previously VP of Software Development at JPMorgan Chase.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Shalmal Sheth · Software Engineer">
+  <meta property="og:description" content="Software engineer at Amazon Prime Video: Watch Parties and a messaging platform that sends billions of messages a month.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://shalmal90.github.io/">
+  <meta property="og:image" content="https://shalmal90.github.io/assets/avatar.jpg">
+  <link rel="icon" href="assets/avatar.jpg">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      document.documentElement.dataset.theme =
+        saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
 
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="#">Shalmal Sheth</a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ml-auto">
-          <li class="nav-item active">
-            <a class="nav-link" href="#">Home
-              <span class="sr-only">(current)</span>
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand mono" href="#top">shalmal<span class="blink">_</span></a>
 
-  <!-- Header -->
-  <header class="bg-primary py-5 mb-5">
-    <div class="container h-100">
-      <div class="row h-100 align-items-center">
-        <div class="col-lg-12">
-          <h1 class="display-4 text-white mt-5 mb-2">Shalmal Sanjay Sheth</h1>
-          <p class="lead mb-5 text-white-50">Actively seeking a Full time position in the field of Computer Science which will provides me an opportunity to utilize my technical skills for developing efficient software solutions.</p>
-        </div>
+      <nav class="iconnav" aria-label="Sections">
+        <a href="#top" data-spy aria-label="Home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span>
+        </a>
+        <a href="#experience" data-spy aria-label="Experience">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6V4h6v2h5a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2 0h2V5.5h-2z"/></svg><span>Experience</span>
+        </a>
+        <a href="#projects" data-spy aria-label="Projects">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zm9 0h7v4h-7zm0 6h7v10h-7zM4 13h7v7H4z"/></svg><span>Projects</span>
+        </a>
+        <a href="#stack" data-spy aria-label="Stack">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7zm-7.6 8.8L12 14.6l7.6-3.8L22 12l-10 5-10-5zm0 5L12 19.6l7.6-3.8L22 17l-10 5-10-5z"/></svg><span>Stack</span>
+        </a>
+        <a href="#contact" data-spy aria-label="Contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3z"/></svg><span>Contact</span>
+        </a>
+      </nav>
+
+      <div class="actions">
+        <button class="search-btn" type="button" data-open-palette aria-label="Open command menu (Ctrl K)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg>
+          <kbd class="mod-key">Ctrl</kbd><kbd>K</kbd>
+        </button>
+        <button class="icon-btn" type="button" id="theme-toggle" aria-label="Toggle color theme">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M11 1h2v3h-2zm0 19h2v3h-2zM1 11h3v2H1zm19 0h3v2h-3zM4.2 2.8l2.1 2.1-1.4 1.4-2.1-2.1zm14.9 14.9 2.1 2.1-1.4 1.4-2.1-2.1zM2.8 19.8l2.1-2.1 1.4 1.4-2.1 2.1zM17.7 4.9l2.1-2.1 1.4 1.4-2.1 2.1z"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Page Content -->
-  <div class="container">
+  <main id="main" class="shell">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="hero-chat dotgrid">
+        <div class="bubble-row reveal">
+          <img class="mini-avatar" src="assets/avatar.jpg" alt="" width="28" height="28">
+          <p class="bubble">hello there <span class="wave" aria-hidden="true">👋</span></p>
+        </div>
+        <form class="ask reveal" id="ask-form" role="search">
+          <label class="sr-only" for="ask-input">Ask me anything</label>
+          <input id="ask-input" type="text" placeholder="Ask me anything… try “experience” or “email”" autocomplete="off">
+          <button type="submit" aria-label="Ask">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5V14l9-2-9-2V3.5L22 12z"/></svg>
+          </button>
+        </form>
+      </div>
 
-    <div class="row">
-      <div class="col-md-8 mb-5">
-        <h2>What I Do</h2>
-        <hr>
-        <h1>JP Morgan Chase (Jan 2020-Present)  Vice President Software engineering</h1>
-        <p>Leading a team to Build an Analytics framework and Ads framework for chase web applications built on Node.js platform.
-          Leading designing and documentation efforts for frameworks and mentoring overseas employees and onsite developers.
-          Technologies: JavaScript, NodeJS, Webpack
+      <div class="hero-card">
+        <div class="portrait tilt">
+          <img src="assets/avatar.jpg" alt="Portrait of Shalmal Sheth" width="200" height="200">
+        </div>
+        <div class="intro">
+          <p class="mono muted">Hey, I'm</p>
+          <h1 class="display">Shalmal Sheth</h1>
+          <p class="mono role-line"><span class="dash" aria-hidden="true"></span><span class="typed" data-words="Software Engineer @ Prime Video|Shipped Watch Parties to millions|Billions of messages a month|Learning ML evaluation">Software Engineer @ Prime Video</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="mono email-line">
+            <button type="button" class="link-btn" data-copy="shalmal.sheth@gmail.com">shalmal.sheth@gmail.com</button>
+            <span class="muted">· Seattle, WA · <time id="local-time">--:--</time></span>
           </p>
-        <a class="btn btn-primary btn-lg" target="_blank" href="https://www.linkedin.com/in/shalmalsheth/">LinkedIn &raquo;</a>
-      </div>
-      <div class="col-md-4 mb-5">
-        <h2>Contact Me</h2>
-        <hr>
-        <address>
-          <strong><Address></Address></strong>
-          <br>9262 Worthington Rd.
-          <br>Westerville Ohio 43082
-          <br>
-        </address>
-        <address>
-          <abbr title="Phone">P:</abbr>
-          269-270-1943
-          <br>
-          <abbr title="Email">E:</abbr>
-          <a href="mailto:#">shalmal.sheth@gmail.com</a>
-        </address>
-      </div>
-    </div>
-    <!-- /.row -->
-
-    <div class="row">
-      <div class="col-md-4 mb-5">
-        <div class="card h-100">
-          <img class="card-img-top" src="./JPMorgan.jpg" alt="">
-          <div class="card-body">
-            <h4 class="card-title">Experience</h4>
-            <p class="card-text">JP Morgan Chase (August 2015-Present) 
-              Associate Software engineering, 
-              Working as an application developer to evolve and build inhouse single page application Framework by providing inputs in form of features and enhancements. 
-              Mentored overseas employees and interns. 
-              Technologies: JavaScript, NodeJS, Webpack
-              </p>
-          </div>
-          <div class="card-footer">
-            <a href="#" class="btn btn-primary">Find Out More!</a>
-          </div>
         </div>
+        <ul class="social-tiles" aria-label="Links">
+          <li><a class="tile tile-li" href="https://www.linkedin.com/in/shalmalsheth/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3zm7 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg></a></li>
+          <li><a class="tile tile-gh" href="https://github.com/shalmal90" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a></li>
+          <li><a class="tile tile-mail" href="mailto:shalmal.sheth@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3z"/></svg></a></li>
+          <li><button class="tile tile-copy" type="button" data-copy="shalmal.sheth@gmail.com" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h11a2 2 0 0 1 2 2v11h-2V5H8zM5 7h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zm0 2v11h10V9z"/></svg></button></li>
+        </ul>
       </div>
-      <div class="col-md-4 mb-5">
-        <div class="card h-100">
-          <img class="card-img-top" src="./js.jpg" alt="">
-          <div class="card-body">
-            <h4 class="card-title">TECHNICAL SKILLS</h4>
-            <p class="card-text"> 
-              Programming Languages: JavaScript, TyprScript, Java, Swift, JSP, CSS, CSS3 and XML. 
-              Frameworks: AngularJS, React, DNN, SharePoint, NodeJS 
-              Database: Microsoft SQL Server 2000/05/08, Oracle 10g/9i: SQL, PL/SQL. 
-              Concepts: Data Structures, Algorithms, Databases and Networking. 
-              Operating System: Windows, Mac, UNIX. 
-              IDEs: Sublime Text , Xcode, Visual Studio, Eclipse, Net Beans, Dreamweaver, Git. 
-              </p>
-          </div>
-          <div class="card-footer">
-            <a href="#" class="btn btn-primary">Find Out More!</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4 mb-5">
-        <div class="card h-100">
-          <img class="card-img-top" src="./pudue.png" alt="">
-          <div class="card-body">
-            <h4 class="card-title">EDUCATIONAL QUALIFICATIONS</h4>
-            <p class="card-text"> 
-              Purdue School of Science, Indianapolis, IN 
-              Master of Science, Computer and Information Sciences Graduated: May-2014 
-              University of Pune, India 
-              Bachelor in Computer Engineering Graduated: Aug-2011 
-              </p>
-          </div>
-          <div class="card-footer">
-            <a href="#" class="btn btn-primary">Find Out More!</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- /.row -->
 
-  </div>
-  <!-- /.container -->
+      <dl class="stats">
+        <div><dt class="mono"><span class="count" data-to="10">10</span>+</dt><dd>years building software</dd></div>
+        <div><dt class="mono"><span class="count" data-to="6">6</span> yrs</dt><dd>at Amazon, Prime Video</dd></div>
+        <div><dt class="mono">B+</dt><dd>messages a month</dd></div>
+        <div><dt class="mono">M+</dt><dd>monthly Watch Party users</dd></div>
+      </dl>
+    </section>
 
-  <!-- Footer -->
-  <footer class="py-5 bg-dark">
-    <div class="container">
-      <p class="m-0 text-center text-white">Copyright &copy; Your Website 2019</p>
-    </div>
-    <!-- /.container -->
+    <div class="hatch" aria-hidden="true"></div>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2 class="display section-title" id="greeting">Hello</h2>
+      <ul class="squares">
+        <li class="reveal">I'm Shalmal, a software engineer with 10+ years of experience, the last six at <a class="u u-amber" href="#exp-amazon">Amazon</a> on Prime Video. I build systems at serious scale: billions of messages a month and billions of events a day.</li>
+        <li class="reveal">I took <a class="u u-pink" href="#proj-watchparty">Watch Parties</a> from idea to launch on Twitch and Prime Video, and I help run the <a class="u u-green" href="#proj-messaging">personalized messaging platform</a> behind Prime Video's push, email and WhatsApp messages.</li>
+        <li class="reveal">Before Amazon I spent five-plus years at <a class="u u-blue" href="#exp-jpmc">JPMorgan Chase</a> building analytics and ads infrastructure, and ended up leading it as VP. I like hard distributed-systems problems and working across product, design and partner teams.</li>
+        <li class="reveal">Next I'm going deeper into applied ML. Right now I'm learning <span class="hl">PySpark</span>, <span class="hl">causal inference</span> and <span class="hl">JAX</span>.</li>
+      </ul>
+    </section>
+
+    <div class="hatch" aria-hidden="true"></div>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <h2 class="display section-title">Experience</h2>
+
+      <details class="row" id="exp-amazon" open>
+        <summary>
+          <span class="logo logo-amazon" aria-hidden="true">a</span>
+          <span class="row-head">
+            <span class="row-title">Amazon · Prime Video</span>
+            <span class="row-meta mono">Jul 2020 – now <span class="pill">6 yrs</span><span class="pill">Seattle, WA</span></span>
+          </span>
+          <span class="now-badge mono"><span class="pulse" aria-hidden="true"></span>current</span>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <p class="role-title"><strong>Software Development Engineer</strong></p>
+          <div class="role">
+            <h3>Personalized Messaging Platform <span class="muted mono">· Prime Video Outbound Engineering</span></h3>
+            <ul>
+              <li>Scaled a personalized messaging platform that now delivers <strong>billions of messages a month</strong> across push, email and WhatsApp, directly driving Prime subscriber growth and channel subscriptions.</li>
+              <li>The platform takes in billions of customer signals a day (streams, watchlist adds, purchases, clicks, subscriptions) and uses them to pick the right message, channel and timing for each customer worldwide.</li>
+              <li>Built event-driven pipelines that connect customer behavior to outbound messages in near real time, across global markets and several business lines.</li>
+              <li>Turn competing priorities from several product managers into one technical roadmap.</li>
+              <li>Own the push, email and WhatsApp (Meta) integrations, each with its own delivery semantics, rate limits and compliance rules.</li>
+            </ul>
+          </div>
+          <div class="role">
+            <h3>Watch Parties <span class="muted mono">· Twitch &amp; Prime Video co-viewing</span></h3>
+            <ul>
+              <li>Took Watch Parties from concept to launch on both Twitch and Prime Video. It's now used by <strong>millions of customers every month</strong>.</li>
+              <li>Full-stack ownership: microservices backend, web, mobile and TV frontends, and the playback sync layer that keeps everyone in step on any device or network.</li>
+              <li>Built and iterated on the system that keeps playback in sync across clients with very different buffering behavior.</li>
+              <li>Coordinated across two orgs, Twitch and Prime Video, with different tech stacks, release cadences and cultures.</li>
+            </ul>
+          </div>
+          <ul class="tags"><li>Java</li><li>TypeScript</li><li>React</li><li>Microservices</li><li>Event-driven</li><li>AWS Lambda</li><li>DynamoDB</li><li>SQS</li><li>Kinesis</li><li>Bedrock</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="exp-jpmc">
+        <summary>
+          <span class="logo logo-jpmc" aria-hidden="true">JP</span>
+          <span class="row-head">
+            <span class="row-title">JPMorgan Chase &amp; Co.</span>
+            <span class="row-meta mono">Jan 2015 – Jul 2020 <span class="pill">5 yrs 7 mos</span><span class="pill">Columbus, OH</span></span>
+          </span>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <div class="role">
+            <h3>Vice President of Software Development <span class="muted mono">· Feb 2020 – Jul 2020</span></h3>
+            <ul>
+              <li>Led engineering for Chase's analytics and ads framework across high-traffic consumer web apps built on Node.js, owning technical direction and delivery.</li>
+              <li>Managed a team of engineers while staying hands-on in the codebase.</li>
+            </ul>
+          </div>
+          <div class="role">
+            <h3>Software Engineer <span class="muted mono">· Jan 2015 – Feb 2020</span></h3>
+            <ul>
+              <li>Spent five years evolving Chase's in-house single-page app framework: new features, long-standing fixes and performance across several consumer products.</li>
+              <li>Built the Analytics Collection Module and the Ads framework for Chase web apps on Node.js, the foundation for the work I later led as VP.</li>
+              <li>Worked with product teams shipping features on financial web apps used by millions of customers.</li>
+            </ul>
+          </div>
+          <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>SPA frameworks</li><li>Analytics</li><li>Ads</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="exp-early">
+        <summary>
+          <span class="logo logo-iu" aria-hidden="true">IN</span>
+          <span class="row-head">
+            <span class="row-title">Early career</span>
+            <span class="row-meta mono">May 2013 – Dec 2014 <span class="pill">Indianapolis, IN</span></span>
+          </span>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <div class="role">
+            <h3>Software Engineer <span class="muted mono">· Guilford Group · Aug – Dec 2014</span></h3>
+            <ul><li>Built new modules and maintained existing ones for the ShipCSX web pages.</li></ul>
+          </div>
+          <div class="role">
+            <h3>Web Developer <span class="muted mono">· Bepko Learning Center, IUPUI · Sep 2013 – May 2014</span></h3>
+            <ul><li>Developed and maintained websites for faculty and staff. Led the migration from DNN 5 to DNN 7.1 and shipped new features on the upgraded platform.</li></ul>
+          </div>
+          <div class="role">
+            <h3>Database &amp; Web Intern <span class="muted mono">· Indy Learning Center, IUPUI · May – Aug 2013</span></h3>
+            <ul><li>Built portable site components with C#, JavaScript, SharePoint and SQL Server.</li></ul>
+          </div>
+          <ul class="tags"><li>Java</li><li>JSP</li><li>ExtJS</li><li>C#</li><li>SharePoint</li><li>DNN</li><li>SQL Server</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="exp-zensar">
+        <summary>
+          <span class="logo logo-gray" aria-hidden="true">Z</span>
+          <span class="row-head">
+            <span class="row-title">Zensar Technologies</span>
+            <span class="row-meta mono">Aug 2010 – May 2011 <span class="pill">Pune, India</span></span>
+          </span>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <div class="role">
+            <h3>Software Engineer Intern</h3>
+            <ul><li>Built Mobile Shopper, an Android shopping app, as a capstone project.</li></ul>
+          </div>
+          <ul class="tags"><li>Java</li><li>Android</li></ul>
+        </div>
+      </details>
+    </section>
+
+    <div class="hatch" aria-hidden="true"></div>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2 class="display section-title">Projects</h2>
+
+      <details class="row" id="proj-watchparty" open>
+        <summary>
+          <span class="logo logo-purple" aria-hidden="true">▶</span>
+          <span class="row-head">
+            <span class="row-title">Watch Parties</span>
+            <span class="row-meta mono">Amazon <span class="pill">Twitch &amp; Prime Video co-viewing</span></span>
+          </span>
+          <a class="row-link" href="#proj-watchparty" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <div class="preview dotgrid">
+            <div class="sync" data-sync>
+              <div class="device tv"><div class="screen"><span class="mono t">00:42:17</span></div><span class="mono label">TV</span></div>
+              <div class="device laptop"><div class="screen"><span class="mono t">00:42:17</span></div><span class="mono label">Web</span></div>
+              <div class="device phone"><div class="screen"><span class="mono t">00:42:17</span></div><span class="mono label">Mobile</span></div>
+              <div class="sync-bar"><span class="mono sync-state">in sync · drift 0 ms</span><div class="track"><span class="head"></span></div></div>
+            </div>
+          </div>
+          <p>Watch a movie together, wherever you are. I took Watch Parties from concept to launch on Twitch and Prime Video, and owned the backend, the web, mobile and TV clients, and the sync layer that keeps everyone on the same frame. Millions of customers use it every month. <span class="muted">(Illustration.)</span></p>
+          <ul class="tags"><li>Microservices</li><li>React</li><li>Playback sync</li><li>Web / Mobile / TV</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="proj-messaging">
+        <summary>
+          <span class="logo logo-amber" aria-hidden="true">✉</span>
+          <span class="row-head">
+            <span class="row-title">Personalized messaging platform</span>
+            <span class="row-meta mono">Amazon <span class="pill">billions of messages / month</span></span>
+          </span>
+          <a class="row-link" href="#proj-messaging" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <div class="preview dotgrid">
+            <div class="flow" aria-hidden="true">
+              <div class="flow-col"><span class="node mono">streams</span><span class="node mono">watchlist</span><span class="node mono">purchases</span><span class="node mono">clicks</span></div>
+              <div class="flow-pipe"><span></span><span></span><span></span></div>
+              <div class="flow-col center"><span class="node core mono">decide<br><small>message · channel · time</small></span></div>
+              <div class="flow-pipe"><span></span><span></span><span></span></div>
+              <div class="flow-col"><span class="node mono">push</span><span class="node mono">email</span><span class="node mono">WhatsApp</span></div>
+            </div>
+          </div>
+          <p>Billions of customer signals a day go in, and the right message comes out on the right channel at the right time, for Prime Video customers worldwide. I built the event-driven pipelines that turn customer behavior into outbound messages in near real time.</p>
+          <ul class="tags"><li>Event-driven</li><li>Kinesis</li><li>SQS</li><li>Lambda</li><li>DynamoDB</li><li>WhatsApp (Meta)</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="proj-triage">
+        <summary>
+          <span class="logo logo-green" aria-hidden="true">⚡</span>
+          <span class="row-head">
+            <span class="row-title">Alarm auto-triage</span>
+            <span class="row-meta mono">Amazon <span class="pill">LLM ops assistant</span></span>
+          </span>
+          <a class="row-link" href="#proj-triage" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <div class="preview dotgrid">
+            <div class="terminal" data-terminal>
+              <div class="term-bar"><span></span><span></span><span></span><em class="mono">triage.log</em></div>
+              <pre class="mono"><code data-lines='[
+"$ triage --ticket ALARM-2041",
+"→ fetching alarm context …",
+"→ matched pattern: weekend send-volume dip (seen 37×)",
+"→ model verdict: FALSE_POSITIVE  confidence 0.93",
+"✓ resolved with evidence attached",
+"$ triage --ticket ALARM-2042",
+"→ no known pattern · escalating to on-call ↗"
+]'></code></pre>
+            </div>
+          </div>
+          <p>An LLM on Amazon Bedrock reads recurring monitoring alarms, matches them to known causes and closes the false positives on its own. Real issues go to a human with the evidence attached. <span class="muted">(Example output; not real ticket data.)</span></p>
+          <ul class="tags"><li>Amazon Bedrock</li><li>AWS Lambda</li><li>Python</li><li>Prompt design</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="proj-slackbot">
+        <summary>
+          <span class="logo logo-pink" aria-hidden="true">💬</span>
+          <span class="row-head">
+            <span class="row-title">Analytics Q&amp;A bot</span>
+            <span class="row-meta mono">Amazon <span class="pill">Slack · natural-language SQL</span></span>
+          </span>
+          <a class="row-link" href="#proj-slackbot" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <div class="preview dotgrid">
+            <div class="chat">
+              <p class="msg me">How many emails went out last week vs the week before?</p>
+              <p class="msg bot"><strong>Up 4.2% week over week.</strong> Here's the query I ran ↓<code class="mono">SELECT week, COUNT(*) FROM sends …</code></p>
+            </div>
+          </div>
+          <p>Ask a question about the team's data in Slack and get the answer, with the query behind it, without writing SQL. <span class="muted">(Example conversation.)</span></p>
+          <ul class="tags"><li>LLM</li><li>Slack API</li><li>SQL</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="proj-igami">
+        <summary>
+          <span class="logo logo-blue" aria-hidden="true">🧭</span>
+          <span class="row-head">
+            <span class="row-title">IGAMI2</span>
+            <span class="row-meta mono">2014 <span class="pill">NSF research · interactive optimization</span></span>
+          </span>
+          <a class="row-link" href="#proj-igami" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <p>A Java multi-agent distributed system for an NSF-funded project. Humans and computers work together to solve NP-hard environmental-model optimization problems, with simulations spread across cluster nodes by the tool's own scheduler.</p>
+          <ul class="tags"><li>Java</li><li>Spring</li><li>Hibernate</li><li>MySQL</li><li>GlassFish</li><li>RMI</li><li>MATLAB</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="proj-face">
+        <summary>
+          <span class="logo logo-amber" aria-hidden="true">👁</span>
+          <span class="row-head">
+            <span class="row-title">Face detection</span>
+            <span class="row-meta mono">2013 <span class="pill">PCA vs LDA</span></span>
+          </span>
+          <a class="row-link" href="#proj-face" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <p>A face detection system that compares Principal Component Analysis with Linear Discriminant Analysis for feature extraction (Purdue).</p>
+          <ul class="tags"><li>MATLAB</li><li>Computer vision</li></ul>
+        </div>
+      </details>
+
+      <details class="row" id="proj-rental">
+        <summary>
+          <span class="logo logo-gray" aria-hidden="true">🎬</span>
+          <span class="row-head">
+            <span class="row-title">Online video rental</span>
+            <span class="row-meta mono">2012 <span class="pill">Distributed computing</span></span>
+          </span>
+          <a class="row-link" href="#proj-rental" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <p>A distributed video rental application, designed and built for a graduate Distributed Computing course at Purdue.</p>
+          <ul class="tags"><li>Java</li><li>Distributed systems</li></ul>
+        </div>
+      </details>
+      <details class="row" id="proj-shopper">
+        <summary>
+          <span class="logo logo-green" aria-hidden="true">🛒</span>
+          <span class="row-head">
+            <span class="row-title">Mobile Shopper</span>
+            <span class="row-meta mono">2011 <span class="pill">Android · Zensar capstone</span></span>
+          </span>
+          <a class="row-link" href="#proj-shopper" aria-label="Link to this project" data-permalink></a>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="row-body">
+          <p>An Android shopping app, built as my capstone project during my internship at Zensar Technologies.</p>
+          <ul class="tags"><li>Java</li><li>Android</li></ul>
+        </div>
+      </details>
+    </section>
+
+    <div class="hatch" aria-hidden="true"></div>
+
+    <!-- Stack -->
+    <section id="stack" class="section">
+      <h2 class="display section-title">Stack</h2>
+      <div class="stack">
+        <div class="stack-group reveal"><span class="num mono">01</span><h3 class="mono">Languages</h3><ul class="tags"><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>C#</li><li>SQL</li></ul></div>
+        <div class="stack-group reveal"><span class="num mono">02</span><h3 class="mono">Frameworks</h3><ul class="tags"><li>React</li><li>Next.js</li><li>Node.js</li><li>Google Guice</li><li>ExtJS</li></ul></div>
+        <div class="stack-group reveal"><span class="num mono">03</span><h3 class="mono">Backend &amp; cloud</h3><ul class="tags"><li>Microservices</li><li>REST</li><li>GraphQL</li><li>Event-driven</li><li>AWS Lambda</li><li>DynamoDB</li><li>SQS</li><li>S3</li><li>Kinesis</li><li>CloudWatch</li></ul></div>
+        <div class="stack-group reveal"><span class="num mono">04</span><h3 class="mono">Messaging &amp; clients</h3><ul class="tags"><li>Push</li><li>Email</li><li>WhatsApp (Meta)</li><li>Web / Mobile / TV</li><li>Playback sync</li></ul></div>
+        <div class="stack-group reveal"><span class="num mono">05</span><h3 class="mono">AI &amp; ML</h3><ul class="tags"><li>Amazon Bedrock</li><li>LLM apps</li><li>AI coding agents</li><li>NumPy</li><li>pandas</li></ul></div>
+        <div class="stack-group reveal"><span class="num mono">06</span><h3 class="mono">Practices</h3><ul class="tags"><li>System design</li><li>CI/CD</li><li>A/B testing</li><li>Code review</li><li>Agile</li></ul></div>
+      </div>
+
+      <h3 class="mono sub">Education</h3>
+      <ol class="edu">
+        <li class="reveal"><span class="mono muted">2014</span><span><strong>M.S., Computer and Information Sciences</strong> · Purdue University, Indianapolis<br><span class="muted">Distributed computing, face detection (PCA/LDA) and metadata extraction projects; seminar on Border Gateway Protocol.</span></span></li>
+        <li class="reveal"><span class="mono muted">2011</span><span><strong>B.E., Computer Engineering</strong> · Savitribai Phule Pune University, India<br><span class="muted">Winner, national-level technical paper presentation competition (2011).</span></span></li>
+      </ol>
+    </section>
+
+    <div class="hatch" aria-hidden="true"></div>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <h2 class="display section-title">Say hi</h2>
+      <p class="reveal">Questions, ideas or just want to say hi? Email is the fastest way to reach me.</p>
+      <div class="cta reveal">
+        <a class="btn primary" href="mailto:shalmal.sheth@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3z"/></svg>
+          Send an email
+        </a>
+        <button class="btn" type="button" data-copy="shalmal.sheth@gmail.com">Copy address</button>
+        <a class="btn" href="https://www.linkedin.com/in/shalmalsheth/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell foot mono">
+    <span>© <span id="year">2026</span> Shalmal Sheth</span>
+    <span class="muted">hand-built · html, css, vanilla js · press <kbd class="mod-key">Ctrl</kbd><kbd>K</kbd></span>
   </footer>
 
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <dialog class="palette" id="palette" aria-label="Command menu">
+    <div class="palette-inner">
+      <div class="palette-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg>
+        <input type="text" id="palette-input" placeholder="Search for a command to run…" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="palette-list">
+      </div>
+      <ul id="palette-list" role="listbox" aria-label="Commands"></ul>
+      <p class="palette-foot mono"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></p>
+    </div>
+  </dialog>
 
+  <div class="toast mono" role="status" aria-live="polite"></div>
 </body>
-
 </html>
