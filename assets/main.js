@@ -11,6 +11,20 @@
   $$(".mod-key").forEach((k) => (k.textContent = isMac ? "⌘" : "Ctrl"));
   $("#year").textContent = new Date().getFullYear();
 
+  /* ---------- role start date: flips "starts Jan 2027" to "current" on the day ---------- */
+  $$("[data-starts]").forEach((row) => {
+    const started = new Date() >= new Date(row.dataset.starts + "T00:00:00");
+    const text = $("[data-badge-text]", row);
+    if (started) {
+      text.textContent = "current";
+      $$("[data-pv-badge]").forEach((b) => b.remove());
+      $$("[data-pv-end]").forEach((d) => (d.textContent = "Jul 2020 – Jan 2027"));
+    } else {
+      $("[data-badge]", row).classList.add("upcoming");
+      $(".row-meta", row).firstChild.textContent = "Jan 2027 ";
+    }
+  });
+
   /* ---------- toast + copy ---------- */
   const toast = $(".toast");
   let toastTimer;
@@ -259,9 +273,10 @@
     { group: "Navigate", icon: "🏠", label: "Home", run: go("#top"), keys: "home top start" },
     { group: "Navigate", icon: "👋", label: "About me", run: go("#about"), keys: "about bio who" },
     { group: "Navigate", icon: "💼", label: "Experience", run: go("#experience"), keys: "experience work jobs career resume" },
+    { group: "Navigate", icon: "🧠", label: "Amazon · Core AI (ML)", hint: "Jan 2027", run: go("#exp-ml"), keys: "ml machine learning core ai new role next evaluation" },
     { group: "Navigate", icon: "🟧", label: "Amazon · Prime Video", hint: "experience", run: go("#exp-amazon"), keys: "amazon prime video aws sde" },
     { group: "Navigate", icon: "🏦", label: "JPMorgan Chase", hint: "experience", run: go("#exp-jpmc"), keys: "jpmorgan chase bank vp" },
-    { group: "Navigate", icon: "🌱", label: "Internships", hint: "experience", run: go("#exp-early"), keys: "early career intern indianapolis iupui guilford zensar" },
+    { group: "Navigate", icon: "🌱", label: "Internships", hint: "experience", run: go("#exp-early"), keys: "early career intern indianapolis iupui guilford" },
     { group: "Navigate", icon: "🧩", label: "Projects", run: go("#projects"), keys: "projects portfolio built" },
     { group: "Navigate", icon: "✉", label: "Messaging platform", hint: "project", run: go("#proj-messaging"), keys: "messaging push email whatsapp notifications scale" },
     { group: "Navigate", icon: "▶️", label: "Watch Parties", hint: "project", run: go("#proj-watchparty"), keys: "watch party parties twitch sync coviewing" },

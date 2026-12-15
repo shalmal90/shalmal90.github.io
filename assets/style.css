@@ -430,3 +430,6 @@ kbd {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+.now-badge.upcoming { color: var(--amber); }
+.now-badge.upcoming .pulse { background: var(--amber); }
